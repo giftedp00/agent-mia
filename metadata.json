@@ -1,0 +1,5 @@
+{
+  "name": "MIIA - Multimodal Investigation & Intelligence Agent",
+  "description": "A professional-grade multimodal intelligence dashboard for analyzing evidence, generating reports, and conducting investigations using Gemini 2.5.",
+  "requestFramePermissions": []
+}
